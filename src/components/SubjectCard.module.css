@@ -1,0 +1,13 @@
+.card{background:#161b27;border:1px solid #2a3347;border-radius:12px;padding:20px;cursor:pointer;transition:all .25s;animation:slideIn .4s ease both}
+.card:hover{border-color:#4ade8060;box-shadow:0 8px 24px rgba(74,222,128,.08);transform:translateY(-3px)}
+.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
+.star{background:none;border:none;font-size:20px;color:#475569;cursor:pointer;transition:color .2s,transform .2s;padding:0;line-height:1}
+.star:hover{transform:scale(1.2)}
+.starOn{color:#f59e0b !important}
+.name{font-size:14px;font-weight:700;color:#f1f5f9;line-height:1.35;margin-bottom:6px}
+.teacher{font-size:12px;color:#64748b;margin-bottom:14px}
+.divider{height:1px;background:#2a3347;margin-bottom:12px}
+.status{font-size:12px;font-weight:700;margin-bottom:12px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{display:flex;align-items:center;gap:4px;font-size:11px;color:#64748b;background:#1e2535;border:1px solid #2a3347;border-radius:6px;padding:3px 8px}
+.chip strong{color:#94a3b8;margin-left:2px}
